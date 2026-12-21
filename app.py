@@ -30,7 +30,7 @@ STALE_GRACE_SECONDS = 90   # ignore terminal statuses right after a push (they m
 # These labels must match the engine's own tables in your LTX notebook.
 RESOLUTIONS = ["384p (fastest)", "480p (recommended)", "704p (high quality, slow)", "1088p (very slow)"]
 ASPECTS = ["16:9 Landscape", "9:16 Portrait", "1:1 Square", "4:3 Standard", "3:4 Portrait"]
-GEMINI_MODELS = ["gemini-3.5", "gemini-3.6", "gemini-3.7", "gemini-3.8"]
+GEMINI_MODELS = ["gemini-3.5-flash", "gemini-3.6-flash", "gemini-3.7-flash", "gemini-3.8-flash"]
 FLUX_KERNEL_SOURCE = "jalo1234/flux-3-klein-unlimited"   # studio notebook whose FLUX.3 Klein engine is embedded in the LTX notebook
 OUTPUT_FILE_NAMES = ("final_episode.mp4", "captions.srt", "thumbnail.jpg", "scenes.json",
                      "style_sheet.json", "storyboard.jpg")
